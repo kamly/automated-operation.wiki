@@ -12,6 +12,12 @@
 [安装使用](https://github.com/kamly/automated-operation/wiki/Install-2)
 
 
+## 卸载
+
+[卸载步骤](https://github.com/kamly/automated-operation/wiki/uninstall-1)
+
+[卸载使用](https://github.com/kamly/automated-operation/wiki/uninstall-2)
+
 
 
 
