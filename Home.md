@@ -18,7 +18,11 @@
 
 [卸载使用](https://github.com/kamly/automated-operation/wiki/uninstall-2)
 
+## 重置
 
+[mysql]()
+
+[redis]()
 
 
 
