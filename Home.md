@@ -20,9 +20,9 @@
 
 ## 重置
 
-[mysql]()
+[mysql](https://github.com/kamly/automated-operation/wiki/reset-mysql)
 
-[redis]()
+[redis](https://github.com/kamly/automated-operation/wiki/reset-redis)
 
 
 
