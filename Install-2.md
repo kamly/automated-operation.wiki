@@ -55,4 +55,10 @@
 
 8. 是否安装 filebeat
 
+选择
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaayf2i98j22l00bs0wy.jpg)
+
+执行之后
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaaz9kn6jj22la08qjv3.jpg)
+
 9. 是否安装 logstash
