@@ -1,4 +1,4 @@
-执行安装命令 `./install.sh`
+## 执行安装命令 `./install.sh`
 
 1. 是否安装 sync_time 时间同步
 
