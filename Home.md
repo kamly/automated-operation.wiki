@@ -7,9 +7,9 @@
 
 ## 安装
 
-[安装步骤](https://github.com/kamly/automated-operation/wiki/Install-1)
+[安装步骤](https://github.com/kamly/automated-operation/wiki/install-1)
 
-[安装使用](https://github.com/kamly/automated-operation/wiki/Install-2)
+[安装使用](https://github.com/kamly/automated-operation/wiki/install-2)
 
 
 ## 卸载
