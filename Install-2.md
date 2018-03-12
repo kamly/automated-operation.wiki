@@ -24,7 +24,7 @@
 4. 是否安装 redis
 
 选择
-![](http://ww1.sinaimg.cn/large/8c2e9604gy1fob9tw2xatj21ri0iy0zm.jpg)
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaas9za7oj22ki0mkk03.jpg)
 
 执行之后
 ![](http://ww1.sinaimg.cn/large/8c2e9604gy1fob9tvnkj8j21ro0h6n0o.jpg)
