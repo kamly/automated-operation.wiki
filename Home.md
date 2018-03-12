@@ -24,5 +24,32 @@
 
 [redis](https://github.com/kamly/automated-operation/wiki/reset-redis)
 
+## 增加 nginx 目录
+
+[增加 nginx 目录]()
+
+## vim 一键配置
+
+[vim 一键配置]()
+
+## crontab 定时任务
+
+[vim 一键配置]()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
