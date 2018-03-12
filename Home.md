@@ -34,8 +34,11 @@
 
 ## crontab 定时任务
 
-[vim 一键配置]()
+[检测 crontab 启动]()
 
+[开启 crontab 任务]()
+
+[关闭 crontab 任务]()
 
 
 
