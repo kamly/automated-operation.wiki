@@ -62,3 +62,15 @@
 ![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaaz9kn6jj22la08qjv3.jpg)
 
 9. 是否安装 logstash
+
+选择
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpab362uphj22l00ew796.jpg)
+
+执行之后
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpab9o5nirj22la07k41g.jpg)
+
+最终
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpab6f824jj22la0is0ya.jpg)
+
+
+
