@@ -1,1 +1,18 @@
-Welcome to the automated-operation wiki!
+# 欢迎使用 automated-operation wiki
+
+## 版本
+
+[版本迭代](https://github.com/kamly/automated-operation/wiki/version)
+
+
+## 安装
+
+[安装步骤](https://github.com/kamly/automated-operation/wiki/Install-1)
+
+[安装使用](https://github.com/kamly/automated-operation/wiki/Install-2)
+
+
+
+
+
+
