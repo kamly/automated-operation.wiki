@@ -40,6 +40,14 @@
 
 [关闭 crontab 任务]()
 
+## 备份
+
+[mysql]()
+
+[redis]()
+
+[nginx]()
+
 
 
 
