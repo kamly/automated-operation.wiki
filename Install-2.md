@@ -35,11 +35,23 @@
 ![](http://ww1.sinaimg.cn/large/8c2e9604gy1fob9twvj6pj21rk0tsajf.jpg)
 
 执行之后
-![](http://ww1.sinaimg.cn/large/8c2e9604gy1fob9txsejij21re14e4cg.jpg)
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaaugqf6dj22l60gqwma.jpg)
 
 6. 是否安装 elasticsearxh
 
+选择
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaausw1xaj22l20eiwkc.jpg)
+
+执行之后
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaava3o8rj22l808kgon.jpg)
+
 7. 是否安装 kibana
+
+选择
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaawcwrtzj22l00ewjxv.jpg)
+
+执行之后
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpaax2yxurj22la0ckgr5.jpg)
 
 8. 是否安装 filebeat
 
