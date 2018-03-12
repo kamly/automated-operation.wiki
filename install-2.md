@@ -73,4 +73,15 @@
 ![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpab6f824jj22la0is0ya.jpg)
 
 
+测试 mysql 连接
+
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpabwfzkiyj22l60lajxs.jpg)
+
+测试 redis 连接
+
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpabyxtm69j22la07mq3t.jpg)
+
+
+
+
 
