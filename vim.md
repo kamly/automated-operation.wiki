@@ -21,8 +21,8 @@ software:
         Theme
 
 例子:
-./vim.sh -s Time Nginx
-./vim.sh -v Time Nginx
+./vim.sh -s Syntastic NERDTree
+./vim.sh -v Syntastic Theme
 ./vim.sh -all
 ./vim.sh -menu
 ```
