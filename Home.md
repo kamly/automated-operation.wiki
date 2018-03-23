@@ -26,19 +26,7 @@
 
 ## 增加 nginx 目录
 
-[增加 nginx 目录]()
-
-## vim 一键配置
-
-[vim 一键配置]()
-
-## crontab 定时任务
-
-[检测 crontab 启动]()
-
-[开启 crontab 任务]()
-
-[关闭 crontab 任务]()
+[增加 nginx 目录](https://github.com/kamly/automated-operation/wiki/vhost)
 
 ## 备份
 
@@ -48,7 +36,17 @@
 
 [nginx]()
 
+## vim 一键配置
 
+[vim 一键配置](https://github.com/kamly/automated-operation/wiki/vim)
+
+## crontab 定时任务
+
+[检测 crontab 启动]()
+
+[开启 crontab 任务]()
+
+[关闭 crontab 任务]()
 
 
 
