@@ -1,5 +1,22 @@
 # 版本
 
+## v2.0
+
+DO
+整理目录
+提供在线安装的选择
+操作的命令行添加参数
+nginx http2
+重写备份脚本
+变量名字统一
+logstash filebeat的配置文件
+
+TODO
+脚本执行日志
+其他系统校验
+
+[版本链接](https://github.com/kamly/automated-operation/releases/tag/v2.0)
+
 ## v1.3
 DO
 - 更新 readme.md
