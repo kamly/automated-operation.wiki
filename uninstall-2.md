@@ -33,5 +33,5 @@ software:
 ### 截图
 
 最终效果
-![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpmzjwofwmj22kc1isnbf.jpg)
+![](http://ww1.sinaimg.cn/large/8c2e9604gy1fpmzlhpz90j227s15wn83.jpg)
 
